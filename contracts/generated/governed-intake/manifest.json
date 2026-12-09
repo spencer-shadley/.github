@@ -1,21 +1,21 @@
 {
   "schema": "GovernedIntakeReleaseManifestV1",
   "schemaFamily": "GovernedIntakeBodyV1",
-  "revision": 25,
+  "revision": 26,
   "producer": {
     "repository": "spencer-shadley/.github",
-    "commit": "44ac6d4097cbc7c035b89cbcc3fb615fb9c8b597"
+    "commit": "fb4289b5265166ebfee6a01a6710715590911865"
   },
-  "payloadDigest": "b330ee39858f191c3bf3e55234847da5e372f5817ba239a2d1346ffa9bca6301",
+  "payloadDigest": "f634e7ab568566fbe9b5f49358b0a14ba1a5bb8a139647f92079ca3e4e31f1eb",
   "files": {
     "feature.md": {
       "path": "feature.md",
-      "sha256": "59ce79cbd83f3412baf723f795bb9b56c967d6197912d4507060524a06b49269",
+      "sha256": "dcd31eac9cacd88ccd1062c7b7b1d779f0190dd46d370c8150a75f1e78f73262",
       "byteLength": 2763
     },
     "feature.yml": {
       "path": "feature.yml",
-      "sha256": "649a1f5a261006c7da3df52aa169b4f4b76ce37c8d6701a588e79782bd940432",
+      "sha256": "97795d19242746eb18f1470c628f13d9eaeb9f0647300b120bc2a6926a9b6c28",
       "byteLength": 4400
     },
     "generator.js": {
@@ -40,8 +40,8 @@
     },
     "governed-intake-body.v1.json": {
       "path": "governed-intake-body.v1.json",
-      "sha256": "eb0a6b1268e025f550856160ad9d9d5fa20de19ba321a39e3cebb44f1dc959e9",
-      "byteLength": 45868
+      "sha256": "dfc876b58117b4683b474b6a8dc5db8862756c88d919f62ccb0aeecd5f23350a",
+      "byteLength": 46707
     },
     "governed-intake-policy-binding.js": {
       "path": "governed-intake-policy-binding.js",
@@ -135,12 +135,12 @@
     },
     "task.md": {
       "path": "task.md",
-      "sha256": "0e507de5b9a0adf654a3fd248be4a8597da777d1ca567d271ab459f20ac3a046",
+      "sha256": "c2e2ccddf5e9a962f0e8c2149ffed5f101d02d9f8c4b4a0a6c4fb2dd46be5cf7",
       "byteLength": 23383
     },
     "task.yml": {
       "path": "task.yml",
-      "sha256": "7a1c4391477985042db83b9b9c3cb7efb0edd3009851fab14e37aad33d75fbc7",
+      "sha256": "e02954202697280d663fdce34f85928c60255a015e736426cb0c4e40d748ec8a",
       "byteLength": 25511
     },
     "verify.js": {
@@ -155,7 +155,7 @@
     }
   },
   "build": {
-    "runtime": "v26.13.1",
+    "runtime": "v24.18.0",
     "compiler": "node:module.stripTypeScriptTypes/strip"
   }
 }
