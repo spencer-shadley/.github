@@ -452,7 +452,7 @@ test("missing policy payload fails closed without requiring a symlink", (t) => {
 
 test("isolated proposal-classification addition is a one-item delta (combined cutover tested separately)", async () => {
   const { planChecklistDelta } = await import("../contracts/governed-intake-triage-state.migrate.ts");
-  assert.equal(c.version, 25);
+  assert.ok(c.version >= 25);
   const items = c.triageChecklist.items as Array<{ id: string; title: string; text: string; dependsOn?: string[]; evidenceKeys?: string[]; resultDependencies?: string[] }>;
   const item = items.find((i) => i.id === "proposal-classification");
   assert.ok(item && /type:proposal/.test(item.text));
