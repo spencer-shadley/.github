@@ -1,0 +1,15 @@
+{
+  "schema": "GovernedIntakeChecklistRevisionsV1",
+  "description": "One checklist-semantics digest per revision (see governed-intake-checklist-revisions.ts). A revision's digest is immutable once any issue can carry its stamp; change an item and the digest changes, so bump the contract version and add the new pair. Revision 25 is the five-category task-profile text that 1858+ open stamps carry.",
+  "revisions": {
+    "18": "1ab3359bb5cb3c08aac3ef881bd1bf2f48a2653bd0867ed07ff497f46fc84d4e",
+    "19": "e02369cfe663da72dc2f15acb9b71059e80bd86454fafba412165158b15e8f26",
+    "20": "d8c7685098c1a3245995341a6943b446d8b4c8b691cfa2a5e9f748dd8c29f03d",
+    "21": "4600f8c856e8ff51cea2fd7e3998d38342c291d0db83c7b1333f1a0572d14f61",
+    "22": "bcb66389551df8eaaeb7692792fb801fbac352f423ed4cb91d782341c6c95b1a",
+    "23": "2ebce83ec7e83bd72d286bd40778e4751736135de201efc39798d770bec36879",
+    "24": "2ebce83ec7e83bd72d286bd40778e4751736135de201efc39798d770bec36879",
+    "25": "b02eaadb55023314aa013492b918616336676387a6406f85061114318c6e69ed",
+    "26": "1b15d0e3d3933826db56b39a8f6b291cd5e56897664b84dd293c76e3d19a14f6"
+  }
+}
