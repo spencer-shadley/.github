@@ -716,7 +716,7 @@
     "source": "contracts/governed-intake-triage-policy.v1.json",
     "description": "Effort definitions, conditional examples, unknown handling, and atomic-high remaining-high rules are owned by the canonical triage policy. This contract does not independently cap prevention RCA at medium or force N=1 leaves to low/medium. Missing evidence is unknown, not low.",
     "decompNotNeededConstraint": "Both ordinary and atomic-high leaves project decomp:unnecessary. The bound disposition and evidence determine effort: ordinary uses low/medium and atomic-high remains high. A tracking parent projects decomp:complete only with its validated child graph; labels never down-calibrate effort (code#6006).",
-    "provenanceEffortCoherence": "triaged-by-<model>-<effort> effort slug is the triage seat's execution effort from the route receipt (docs/contracts/issue-triage-provenance.md §4), not a requirement that work-effort labels match (e.g. triaged-by-claude-opus-5-high on effort:medium is lawful; code#6006)"
+    "provenanceEffortCoherence": "triaged-by-<model>-<effort> effort slug is the triage seat's execution effort from the route receipt (docs/contracts/issue-provenance.md (Triage event §4)), not a requirement that work-effort labels match (e.g. triaged-by-claude-opus-5-high on effort:medium is lawful; code#6006)"
   },
   "idempotency": {
     "key": "workUnitKey",
