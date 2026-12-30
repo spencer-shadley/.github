@@ -4,9 +4,9 @@
   "revision": 26,
   "producer": {
     "repository": "spencer-shadley/.github",
-    "commit": "fb4289b5265166ebfee6a01a6710715590911865"
+    "commit": "2167ca19778013889e34e56843f01630fc345be1"
   },
-  "payloadDigest": "f634e7ab568566fbe9b5f49358b0a14ba1a5bb8a139647f92079ca3e4e31f1eb",
+  "payloadDigest": "a0cf04edf37115d6275b308b5cb6d0bc3a425b5254324cfc955d6de8f718e5fa",
   "files": {
     "feature.md": {
       "path": "feature.md",
@@ -40,8 +40,8 @@
     },
     "governed-intake-body.v1.json": {
       "path": "governed-intake-body.v1.json",
-      "sha256": "dfc876b58117b4683b474b6a8dc5db8862756c88d919f62ccb0aeecd5f23350a",
-      "byteLength": 46707
+      "sha256": "5010110f233a7ea88c789b4ed341a2edc598775ffbc333414c9a95a00aa0dcd3",
+      "byteLength": 46715
     },
     "governed-intake-policy-binding.js": {
       "path": "governed-intake-policy-binding.js",
@@ -155,7 +155,7 @@
     }
   },
   "build": {
-    "runtime": "v24.18.0",
+    "runtime": "v22.24.0",
     "compiler": "node:module.stripTypeScriptTypes/strip"
   }
 }
